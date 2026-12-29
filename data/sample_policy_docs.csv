@@ -1,0 +1,5 @@
+doc_id,title,content
+DOC001,Duplicate Claim Policy,"Only the first valid claim is processed. Duplicate claims are denied."
+DOC002,Missing Documents Policy,"Claim needs bill, discharge summary and prescription where applicable."
+DOC003,Coverage Policy,"Procedures not covered under member policy are denied."
+DOC004,Claim Approval Policy,"Complete documents and amount within limit are approved after verification."

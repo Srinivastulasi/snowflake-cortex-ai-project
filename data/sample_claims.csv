@@ -1,0 +1,9 @@
+claim_id,member_id,provider_name,service_date,claim_amount,claim_status,denial_reason,claim_note
+CLM1001,MEM001,City Care Hospital,2026-12-01,12500,DENIED,Duplicate claim,Same claim submitted twice by provider
+CLM1002,MEM002,Apollo Clinic,2026-12-02,8400,APPROVED,,Claim approved after document verification
+CLM1003,MEM003,Metro Diagnostics,2026-12-03,3200,DENIED,Missing documents,Lab report missing
+CLM1004,MEM004,City Care Hospital,2026-12-04,21000,DENIED,Duplicate claim,Duplicate entry found in batch file
+CLM1005,MEM005,Sunrise Hospital,2026-12-05,15600,PENDING,,Waiting for medical records review
+CLM1006,MEM006,Metro Diagnostics,2026-12-06,5400,DENIED,Not covered,Cosmetic procedure not covered
+CLM1007,MEM007,Apollo Clinic,2026-12-07,9800,APPROVED,,All documents clear
+CLM1008,MEM008,Sunrise Hospital,2026-12-08,18700,DENIED,Missing documents,Discharge summary missing
