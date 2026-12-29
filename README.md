@@ -1,10 +1,10 @@
 # Snowflake Cortex AI Healthcare Claims Assistant
 
-A demo project for Data Engineering and Backend Engineering.
+A project for Data Engineering and Backend Engineering.
 
 This project shows how Snowflake Cortex AI can help a healthcare claims team ask questions in simple English, summarise claim notes, classify denial reasons, search policy documents, and get answers with evidence from governed data inside Snowflake.
 
-It is a learning and portfolio demo built with sample data. It does not use real patient data and it does not claim production deployment at any company.
+Built with sample data. It does not use real patient data and it does not claim production deployment at any company.
 
 ## What this project covers
 
